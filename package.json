@@ -1,0 +1,26 @@
+{
+  "name": "savings-account-project",
+  "version": "1.0.0",
+  "description": "Software Engineering 2 - Savings account System",
+  "license": "ISC",
+  "author": "Santiago Lopez",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "watch": "nodemon --watch src --ext ts,js,json --exec ts-node src/index.ts"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1"
+  }
+}
